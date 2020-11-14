@@ -25,10 +25,10 @@ Instruction depends on current firmware:
 Assuming you booted OpenWRT from flash, bootloader must have been switched to second kernel partition.
 You should flash it from failsafe - to be sure no process writes to flash.
 
-`dd if=/tmp/firmware.trx of=data bs=4194304 count=1`
-`mtd write data kernel`
-`dd if=/tmp/firmware.trx of=data bs=4194304 skip=1`
-`mtd -r write data ubi`
+```dd if=/tmp/firmware.trx of=data bs=4194304 count=1
+mtd write data kernel
+dd if=/tmp/firmware.trx of=data bs=4194304 skip=1
+mtd -r write data ubi```
 
 ### OEM Xiaomi firmware
 
