@@ -16,9 +16,8 @@ You need shell access to the router
 ## NAND flash - how to do it
 
 One common thing is have to upload firmware file (trx) to the router to file /tmp/firmware.trx.
-
 Then split it correctly and flash each part in specific order - it depends on available partitions.
-Instruction depends on current firmware:
+Please reset to factory settings after first flash.
 
 ### OpenWRT
 
