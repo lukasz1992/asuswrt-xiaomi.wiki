@@ -23,6 +23,7 @@ Please reset to factory settings after first flash.
 You should flash it from failsafe - to be sure no process writes to flash.
 
 ```
+cd /tmp
 dd if=/tmp/firmware.trx of=data bs=4194304 count=1
 mtd write data kernel
 dd if=/tmp/firmware.trx of=data bs=4194304 skip=1
@@ -34,6 +35,7 @@ mtd -r write data ubi
 Bootloader must be switched to a second kernel partition.
 
 ```
+cd /tmp
 nvram set flag_try_sys1_failed=1
 nvram commit
 mtd erase linux
@@ -48,6 +50,7 @@ mtd -r write data RootFS
 This is the most complicated, as there are 4 parts and /tmp is not large enough to fit these parts
 
 ```
+cd /tmp
 nvram set flag_try_sys1_failed=1
 nvram commit
 mount /tmp -o remount,size=64M
