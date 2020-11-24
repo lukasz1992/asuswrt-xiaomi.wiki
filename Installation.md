@@ -57,7 +57,7 @@ mtd_write write data Storage
 dd if=/tmp/firmware.trx bs=65536 skip=320 count=16 of=data
 mtd_write write data Config
 dd if=/tmp/firmware.trx bs=65536 count=320 of=data
-mtd_write write data Firmware_Stub`
+mtd_write write data Firmware_Stub
 reboot -f
 ```
 
