@@ -32,8 +32,6 @@ mtd -r write data ubi
 
 ### OEM Xiaomi firmware
 
-Bootloader must be switched to a second kernel partition.
-
 ```
 cd /tmp
 nvram set flag_try_sys1_failed=1
@@ -46,8 +44,6 @@ mtd -r write data RootFS
 ```
 
 ### Padavan
-
-This is the most complicated, as there are 4 parts and /tmp is not large enough to fit these parts
 
 ```
 cd /tmp
@@ -69,4 +65,4 @@ reboot -f
 
 Nobody reported a problem with SPI flash, so it is probably much easier.
 
-Please open a ticket if you want to help me with that
+Please open a ticket if you want to help me with that.
