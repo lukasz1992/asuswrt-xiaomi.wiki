@@ -36,11 +36,11 @@ mtd -r write data ubi
 cd /tmp
 nvram set flag_try_sys1_failed=1
 nvram commit
-mtd erase linux
+mtd erase kernel0
 dd if=/tmp/firmware.trx of=data bs=4194304 count=1
-mtd write data linux2
+mtd write data kernel1
 dd if=/tmp/firmware.trx of=data bs=4194304 skip=1
-mtd -r write data RootFS
+mtd -r write data rootfs0
 ```
 
 ### Padavan
