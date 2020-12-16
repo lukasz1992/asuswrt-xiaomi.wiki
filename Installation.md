@@ -12,11 +12,9 @@ Yes, but it depended on custom code I decided to remove, as I want to keep AsusW
 
 ## NAND flash - how to do it
 
-One common thing is have to upload firmware file (trx) to the router to file /tmp/firmware.trx.
+One common thing is you have to upload firmware file (trx) to the router to file /tmp/firmware.trx.
 
-Then split it correctly and flash each part in specific order - it depends on available partitions.
-
-Please reset to factory settings after first flash.
+Then follow the instructions below; please also reset to factory settings after first flash.
 
 ### OpenWRT
 
