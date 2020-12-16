@@ -14,7 +14,7 @@ Yes, but it depended on custom code I decided to remove, as I want to keep AsusW
 
 One common thing is you have to upload firmware file (trx) to the router to file /tmp/firmware.trx.
 
-Then follow the instructions below; please also reset to factory settings after first flash.
+Then follow the instructions below; please also reset to factory settings on AsusWRT after first flash.
 
 ### OpenWRT
 
