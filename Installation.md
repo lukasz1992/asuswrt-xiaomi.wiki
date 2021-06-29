@@ -58,6 +58,8 @@ mtd_write write data Firmware_Stub
 reboot -f
 ```
 
+You can ignore this error: `Image file 'data' is empty!`
+
 # SPI flash
 
 Nobody reported a problem with SPI flash, so it is probably much easier.
