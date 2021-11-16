@@ -16,6 +16,8 @@ One common thing is you have to upload firmware file (trx) to the router to file
 
 Then follow the instructions below; please also reset to factory settings on AsusWRT after first flash.
 
+Warning: Currently bad blocks on NAND makes image unbootable, please check if you have bad blocks (happen often in Toshiba NAND chips)
+
 ### OpenWRT
 
 You should flash it from failsafe - to be sure no process writes to flash.
